@@ -1,0 +1,506 @@
+﻿[
+    {
+        "files":  [
+                      {
+                          "name":  "MANUAL-DE-WORD-BASICO.pdf",
+                          "disk":  "MANUAL-DE-WORD-BASICO.pdf",
+                          "size":  3920803
+                      }
+                  ],
+        "name":  "Word",
+        "tag":  "Ofimatica",
+        "folder":  "Word"
+    },
+    {
+        "name":  "Libros de Referencia",
+        "children":  [
+                         {
+                             "files":  [
+                                           {
+                                               "size":  0,
+                                               "name":  "A",
+                                               "disk":  "A",
+                                               "type":  "folder",
+                                               "note":  "5 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "B",
+                                               "disk":  "B",
+                                               "type":  "folder",
+                                               "note":  "3 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "C",
+                                               "disk":  "C",
+                                               "type":  "folder",
+                                               "note":  "7 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "CH",
+                                               "disk":  "CH",
+                                               "type":  "folder",
+                                               "note":  "1 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "D",
+                                               "disk":  "D",
+                                               "type":  "folder",
+                                               "note":  "10 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "E",
+                                               "disk":  "E",
+                                               "type":  "folder",
+                                               "note":  "2 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "G",
+                                               "disk":  "G",
+                                               "type":  "folder",
+                                               "note":  "5 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "H",
+                                               "disk":  "H",
+                                               "type":  "folder",
+                                               "note":  "3 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "I",
+                                               "disk":  "I",
+                                               "type":  "folder",
+                                               "note":  "1 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "J",
+                                               "disk":  "J",
+                                               "type":  "folder",
+                                               "note":  "4 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "L",
+                                               "disk":  "L",
+                                               "type":  "folder",
+                                               "note":  "4 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "M",
+                                               "disk":  "M",
+                                               "type":  "folder",
+                                               "note":  "2 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "N",
+                                               "disk":  "N",
+                                               "type":  "folder",
+                                               "note":  "2 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "P",
+                                               "disk":  "P",
+                                               "type":  "folder",
+                                               "note":  "5 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "R",
+                                               "disk":  "R",
+                                               "type":  "folder",
+                                               "note":  "3 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "S",
+                                               "disk":  "S",
+                                               "type":  "folder",
+                                               "note":  "3 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "T",
+                                               "disk":  "T",
+                                               "type":  "folder",
+                                               "note":  "3 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "U",
+                                               "disk":  "U",
+                                               "type":  "folder",
+                                               "note":  "4 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "V",
+                                               "disk":  "V",
+                                               "type":  "folder",
+                                               "note":  "4 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "Z",
+                                               "disk":  "Z",
+                                               "type":  "folder",
+                                               "note":  "2 archivos"
+                                           }
+                                       ],
+                             "name":  "CLÁSICOS",
+                             "folder":  "CLÁSICOS"
+                         },
+                         {
+                             "files":  [
+                                           {
+                                               "name":  "Demasiados plátanos.epub",
+                                               "disk":  "Demasiados plátanos.epub",
+                                               "size":  1788627
+                                           },
+                                           {
+                                               "name":  "Dentro de la World Wide Web.epub",
+                                               "disk":  "Dentro de la World Wide Web.epub",
+                                               "size":  884216
+                                           },
+                                           {
+                                               "name":  "El bate perdido.epub",
+                                               "disk":  "El bate perdido.epub",
+                                               "size":  1121234
+                                           },
+                                           {
+                                               "name":  "El cuervo generoso.epub",
+                                               "disk":  "El cuervo generoso.epub",
+                                               "size":  761884
+                                           },
+                                           {
+                                               "name":  "El niño y el tambor.epub",
+                                               "disk":  "El niño y el tambor.epub",
+                                               "size":  1821109
+                                           },
+                                           {
+                                               "name":  "El Sr. Anand tiene una aventura.epub",
+                                               "disk":  "El Sr. Anand tiene una aventura.epub",
+                                               "size":  478279
+                                           },
+                                           {
+                                               "name":  "Hormigas ocupadas.epub",
+                                               "disk":  "Hormigas ocupadas.epub",
+                                               "size":  558748
+                                           },
+                                           {
+                                               "name":  "La hora del baño para Chunnu y Munnu.epub",
+                                               "disk":  "La hora del baño para Chunnu y Munnu.epub",
+                                               "size":  484856
+                                           },
+                                           {
+                                               "name":  "Mi mejor amiga.epub",
+                                               "disk":  "Mi mejor amiga.epub",
+                                               "size":  908720
+                                           },
+                                           {
+                                               "name":  "Pequeños pintores.epub",
+                                               "disk":  "Pequeños pintores.epub",
+                                               "size":  1818661
+                                           },
+                                           {
+                                               "name":  "Pishi atrapado en una tormenta.epub",
+                                               "disk":  "Pishi atrapado en una tormenta.epub",
+                                               "size":  844397
+                                           },
+                                           {
+                                               "name":  "Ratón en la casa.epub",
+                                               "disk":  "Ratón en la casa.epub",
+                                               "size":  543407
+                                           },
+                                           {
+                                               "name":  "Sringeri Srinivas aprende a reír.epub",
+                                               "disk":  "Sringeri Srinivas aprende a reír.epub",
+                                               "size":  1873266
+                                           },
+                                           {
+                                               "name":  "Volando alto.epub",
+                                               "disk":  "Volando alto.epub",
+                                               "size":  1075137
+                                           },
+                                           {
+                                               "name":  "Yendo a comprar un libro.epub",
+                                               "disk":  "Yendo a comprar un libro.epub",
+                                               "size":  1162195
+                                           },
+                                           {
+                                               "name":  "¡El cepillado no es divertido!.epub",
+                                               "disk":  "¡El cepillado no es divertido!.epub",
+                                               "size":  745039
+                                           },
+                                           {
+                                               "name":  "¡INMERSIÓN!.epub",
+                                               "disk":  "¡INMERSIÓN!.epub",
+                                               "size":  2229741
+                                           },
+                                           {
+                                               "name":  "¡Puedo escalar!.epub",
+                                               "disk":  "¡Puedo escalar!.epub",
+                                               "size":  524324
+                                           },
+                                           {
+                                               "name":  "«¡Mi pez!» «No, mi pez!».epub",
+                                               "disk":  "«¡Mi pez!» «No, mi pez!».epub",
+                                               "size":  1453278
+                                           }
+                                       ],
+                             "name":  "Global Digital Library",
+                             "folder":  "Global Digital Library"
+                         },
+                         {
+                             "files":  [
+                                           {
+                                               "name":  "1- Los dioses del Olimpo 1. El Ladron Del Rayo.pdf",
+                                               "disk":  "1- Los dioses del Olimpo 1. El Ladron Del Rayo.pdf",
+                                               "size":  1552088
+                                           },
+                                           {
+                                               "name":  "1- Los dioses del Olimpo 2. El Mar De Los Monstros.pdf",
+                                               "disk":  "1- Los dioses del Olimpo 2. El Mar De Los Monstros.pdf",
+                                               "size":  786753
+                                           },
+                                           {
+                                               "name":  "1- Los dioses del Olimpo 3. La Maldicion del Titan.pdf",
+                                               "disk":  "1- Los dioses del Olimpo 3. La Maldicion del Titan.pdf",
+                                               "size":  1386789
+                                           },
+                                           {
+                                               "name":  "1- Los dioses del Olimpo 4. La Batalla Del Laberinto.pdf",
+                                               "disk":  "1- Los dioses del Olimpo 4. La Batalla Del Laberinto.pdf",
+                                               "size":  1665668
+                                           },
+                                           {
+                                               "name":  "1- Los dioses del Olimpo 5. El Ultimo Heroe Del Olimpo.pdf",
+                                               "disk":  "1- Los dioses del Olimpo 5. El Ultimo Heroe Del Olimpo.pdf",
+                                               "size":  1714570
+                                           },
+                                           {
+                                               "name":  "2- Los Heróes del Olimpo - 4) La casa de Hades .pdf",
+                                               "disk":  "2- Los Heróes del Olimpo - 4) La casa de Hades .pdf",
+                                               "size":  2539505
+                                           },
+                                           {
+                                               "name":  "2- Los Héroes del Olimpo - 1) El heroe perdido.pdf",
+                                               "disk":  "2- Los Héroes del Olimpo - 1) El heroe perdido.pdf",
+                                               "size":  1663473
+                                           },
+                                           {
+                                               "name":  "2- Los Héroes del Olimpo - 2) El Hijo de Neptuno.pdf",
+                                               "disk":  "2- Los Héroes del Olimpo - 2) El Hijo de Neptuno.pdf",
+                                               "size":  1806355
+                                           },
+                                           {
+                                               "name":  "2- Los Héroes del Olimpo - 3) La marca de atenea.pdf",
+                                               "disk":  "2- Los Héroes del Olimpo - 3) La marca de atenea.pdf",
+                                               "size":  2426026
+                                           },
+                                           {
+                                               "name":  "2- Los Héroes Del Olimpo - 5) La Sangre Del Olimpo.pdf",
+                                               "disk":  "2- Los Héroes Del Olimpo - 5) La Sangre Del Olimpo.pdf",
+                                               "size":  2891287
+                                           },
+                                           {
+                                               "name":  "3.- Las crónicas de Kane 1 - La Piramide Roja - Rick Riordan.pdf",
+                                               "disk":  "3.- Las crónicas de Kane 1 - La Piramide Roja - Rick Riordan.pdf",
+                                               "size":  1797524
+                                           },
+                                           {
+                                               "name":  "3.- Las crónicas de Kane 2 - El Trono de Fuego - Rick Riordan.pdf",
+                                               "disk":  "3.- Las crónicas de Kane 2 - El Trono de Fuego - Rick Riordan.pdf",
+                                               "size":  1922957
+                                           },
+                                           {
+                                               "name":  "3.- Las crónicas de Kane 3 - La Sombra de la Serpiente - Rick Riordan.pdf",
+                                               "disk":  "3.- Las crónicas de Kane 3 - La Sombra de la Serpiente - Rick Riordan.pdf",
+                                               "size":  1449497
+                                           },
+                                           {
+                                               "name":  "4- Las crónicas de Magnus Chase 1.  La Espada del Tiempo.pdf",
+                                               "disk":  "4- Las crónicas de Magnus Chase 1.  La Espada del Tiempo.pdf",
+                                               "size":  1792454
+                                           },
+                                           {
+                                               "name":  "4- Las crónicas de Magnus Chase 2. El Martillo de Thor.pdf",
+                                               "disk":  "4- Las crónicas de Magnus Chase 2. El Martillo de Thor.pdf",
+                                               "size":  3038757
+                                           },
+                                           {
+                                               "name":  "4- Las crónicas de Magnus Chase 3. El Barco de la Muerte.pdf",
+                                               "disk":  "4- Las crónicas de Magnus Chase 3. El Barco de la Muerte.pdf",
+                                               "size":  2575122
+                                           },
+                                           {
+                                               "name":  "4- Las crónicas de Magnus Chase 4. Heroes Nordicos.pdf",
+                                               "disk":  "4- Las crónicas de Magnus Chase 4. Heroes Nordicos.pdf",
+                                               "size":  1727946
+                                           },
+                                           {
+                                               "name":  "5- Las Pruebas de Apolo 1. El Oraculo Oculto.pdf",
+                                               "disk":  "5- Las Pruebas de Apolo 1. El Oraculo Oculto.pdf",
+                                               "size":  4676716
+                                           },
+                                           {
+                                               "name":  "5- Las Pruebas de Apolo 2. La Profecía Oscura.pdf",
+                                               "disk":  "5- Las Pruebas de Apolo 2. La Profecía Oscura.pdf",
+                                               "size":  2760512
+                                           },
+                                           {
+                                               "name":  "5- Las Pruebas de Apolo 3. Laberinto en Llamas.pdf",
+                                               "disk":  "5- Las Pruebas de Apolo 3. Laberinto en Llamas.pdf",
+                                               "size":  2434848
+                                           },
+                                           {
+                                               "name":  "6- Las aventuras de Percy y los Kane 1. El Hijo de Sobek.pdf",
+                                               "disk":  "6- Las aventuras de Percy y los Kane 1. El Hijo de Sobek.pdf",
+                                               "size":  441333
+                                           },
+                                           {
+                                               "name":  "6- Las aventuras de Percy y los Kane 2. El baculo de serapis.pdf",
+                                               "disk":  "6- Las aventuras de Percy y los Kane 2. El baculo de serapis.pdf",
+                                               "size":  710063
+                                           },
+                                           {
+                                               "name":  "6- Las aventuras de Percy y los Kane 3. La Corona de Ptolomeo.pdf",
+                                               "disk":  "6- Las aventuras de Percy y los Kane 3. La Corona de Ptolomeo.pdf",
+                                               "size":  2225088
+                                           },
+                                           {
+                                               "name":  "Extras 1. Los expedientes del semidios.pdf",
+                                               "disk":  "Extras 1. Los expedientes del semidios.pdf",
+                                               "size":  1348248
+                                           },
+                                           {
+                                               "name":  "Extras 2. Semidioses y monstruos.pdf",
+                                               "disk":  "Extras 2. Semidioses y monstruos.pdf",
+                                               "size":  12479145
+                                           },
+                                           {
+                                               "name":  "Extras 4. Diarios Semidios.pdf",
+                                               "disk":  "Extras 4. Diarios Semidios.pdf",
+                                               "size":  516483
+                                           },
+                                           {
+                                               "name":  "Extras 5. Dioses Griegos.pdf",
+                                               "disk":  "Extras 5. Dioses Griegos.pdf",
+                                               "size":  6006430
+                                           },
+                                           {
+                                               "name":  "Extras 7. La cantante de Apolo.pdf",
+                                               "disk":  "Extras 7. La cantante de Apolo.pdf",
+                                               "size":  191308
+                                           }
+                                       ],
+                             "name":  "PERCY JACKSON´S",
+                             "folder":  "PERCY JACKSON´S"
+                         },
+                         {
+                             "files":  [
+                                           {
+                                               "size":  0,
+                                               "name":  "Atlas",
+                                               "disk":  "Atlas",
+                                               "type":  "folder",
+                                               "note":  "2 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "Biografías",
+                                               "disk":  "Biografías",
+                                               "type":  "folder",
+                                               "note":  "2 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "Diccionarios",
+                                               "disk":  "Diccionarios",
+                                               "type":  "folder",
+                                               "note":  "2 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "Enciclopedias",
+                                               "disk":  "Enciclopedias",
+                                               "type":  "folder",
+                                               "note":  "2 archivos"
+                                           },
+                                           {
+                                               "size":  0,
+                                               "name":  "Manuales",
+                                               "disk":  "Manuales",
+                                               "type":  "folder",
+                                               "note":  "17 archivos"
+                                           }
+                                       ],
+                             "name":  "REFERENCIA",
+                             "folder":  "REFERENCIA"
+                         }
+                     ],
+        "tag":  "Lectura",
+        "folder":  "Libros Referencia"
+    },
+    {
+        "files":  [
+                      {
+                          "name":  "Cuaderno de actividades segundo grado volumen 1_20122018.pdf",
+                          "disk":  "Cuaderno de actividades segundo grado volumen 1_20122018.pdf",
+                          "size":  78351047
+                      },
+                      {
+                          "name":  "Guía del docente, 2do. grado, vol. 1.pdf",
+                          "disk":  "Guía del docente, 2do. grado, vol. 1.pdf",
+                          "size":  39860043
+                      }
+                  ],
+        "name":  "Segundo Grado",
+        "tag":  "Educacion Basica",
+        "folder":  "Segundo Grado"
+    },
+    {
+        "files":  [
+                      {
+                          "name":  "Cuaderno de actividades tercer grado volumen 1.pdf",
+                          "disk":  "Cuaderno de actividades tercer grado volumen 1.pdf",
+                          "size":  49781684
+                      },
+                      {
+                          "name":  "Guía 3er Grado completo v4 21 Dic.pdf",
+                          "disk":  "Guía 3er Grado completo v4 21 Dic.pdf",
+                          "size":  28833461
+                      }
+                  ],
+        "name":  "Tercer Grado",
+        "tag":  "Educacion Basica",
+        "folder":  "Tercer Grado"
+    },
+    {
+        "files":  [
+                      {
+                          "name":  "PROPUESTA CURRICULAR 1 a 6.docx",
+                          "disk":  "PROPUESTA CURRICULAR 1 a 6.docx",
+                          "size":  26356
+                      },
+                      {
+                          "name":  "PROPUESTA CURRICULAR 7 8 9.docx",
+                          "disk":  "PROPUESTA CURRICULAR 7 8 9.docx",
+                          "size":  28490
+                      }
+                  ],
+        "name":  "Documentos",
+        "tag":  "Varios",
+        "folder":  "Documentos"
+    }
+]

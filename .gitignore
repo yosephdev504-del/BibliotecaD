@@ -1,0 +1,50 @@
+# =============================================
+# Biblioteca Virtual - .gitignore
+# Excluir archivos de contenido pesado
+# Solo subir código y estructura de carpetas
+# =============================================
+
+# --- Archivos de documentos y libros ---
+*.pdf
+*.epub
+*.docx
+*.doc
+*.rtf
+
+# --- Archivos de Excel ---
+*.xlsx
+*.xls
+
+# --- Archivos de PowerPoint (excepto LEER.pptx) ---
+*.pptx
+!LEER.pptx
+
+# --- Archivos multimedia ---
+*.mp4
+*.mp3
+*.avi
+*.mkv
+*.mov
+*.wav
+*.flac
+
+# --- Archivos de imagen pesados ---
+# (mantenemos logo.jpeg y template.jpg para la interfaz)
+
+# --- Bases de datos ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Archivos temporales de Office ---
+~$*
+
+# --- Archivos del sistema ---
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# --- Archivos temporales ---
+*.tmp
+*.temp
+*.bak

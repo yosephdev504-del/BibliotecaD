@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Biblioteca Digital — Explora tu colección de recursos educativos: Big Data, Excel, Diseño Web, Programación, y más.">
+  <title>📚 Biblioteca Digital — Yoseph</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+</head>
+<body>
+
+  <!-- Floating Background Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <div class="app-container">
+
+    <!-- ═══ Header ═══ -->
+    <header class="header">
+      <div class="logo-section">
+        <img src="logo.jpeg" alt="Logo Biblioteca" class="logo-img">
+        <div class="logo-text">
+          <h1>Biblioteca Digital</h1>
+          <p>Recursos Educativos</p>
+        </div>
+      </div>
+
+      <div class="search-container">
+        <span class="search-icon">🔍</span>
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Buscar archivos, cursos, materias…  (presiona /)"
+          autocomplete="off"
+        >
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat-item">
+          <span class="stat-number" id="statCategories">0</span>
+          <span class="stat-label">Materias</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" id="statFiles">0</span>
+          <span class="stat-label">Archivos</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" id="statSize">0</span>
+          <span class="stat-label">Total</span>
+        </div>
+        <div class="stat-item settings-btn" id="settingsBtn" title="Configurar Directorio" style="cursor: pointer;">
+          <span class="stat-number" style="font-size: 1.5rem;">⚙️</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ═══ Breadcrumb ═══ -->
+    <nav class="breadcrumb" id="breadcrumb">
+      <span class="breadcrumb-current">📚 Biblioteca</span>
+    </nav>
+
+    <!-- ═══ Main Content ═══ -->
+    <main class="view-container" id="viewContainer">
+      <!-- Rendered by JS -->
+    </main>
+
+    <!-- ═══ Footer ═══ -->
+    <footer class="footer">
+      Biblioteca Digital © 2026 — Hecho con ❤️
+    </footer>
+
+  </div>
+
+  <!-- Settings Modal (Hidden by Default) -->
+  <div class="settings-modal-overlay" id="settingsModal" style="display: none;">
+    <div class="settings-modal">
+      <h2>⚙️ Configuración del Directorio</h2>
+      <p>Pega aquí la ruta completa de la carpeta <strong>yoseph proy</strong>. Esto es útil si mueves la aplicación a otra computadora o tablet.</p>
+      <p class="path-hint">Ejemplo: <code>C:\Users\MIGUEL PAZ BARAHONA\Desktop\yoseph proy</code> o <code>/storage/emulated/0/yoseph proy</code></p>
+      
+      <input type="text" id="directoryInput" class="directory-input" placeholder="Ej: C:\Users\Nombre\Desktop\yoseph proy">
+      
+      <div class="modal-actions">
+        <button class="btn-cancel" id="btnCancelSettings">Cancelar</button>
+        <button class="btn-save" id="btnSaveSettings">Guardar y Actualizar</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
